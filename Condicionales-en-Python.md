@@ -19,4 +19,4 @@ Para las sentencias condicionales compuestas en Python también debemos usar la 
  
 `TAB Instrucciones a ejecutar`
 
-*Nunca se ejecutarán ambas ramas a la vez, solo una de ellas ya sea la rama verdadera o la rama falsa.
+*Nunca se ejecutarán ambas ramas a la vez, solo una de ellas ya sea la rama de la condición verdadera o la rama de la condición falsa.
