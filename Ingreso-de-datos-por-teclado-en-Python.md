@@ -10,4 +10,6 @@ Cuando pedimos datos de entrada al usuario, ya sea que este ingrese palabras, n�
 
 `numero = complex(input("Ingrese un número complejo: "))`
 
-*Es importante recordar que para imprimir las variables numéricas que pedimos por teclado no se pueden concatenar con un + a una leyenda ya que en Python eso solo se puede hacer con texto. Para eso puedes transformar la variable con un string() o poniendo una "," en vez de un "+".
+*Es importante recordar que al imprimir las variables numéricas que pedimos por teclado, estas no se pueden concatenar con un "+" a una leyenda ya que Python solo puede hacer eso con texto. Entonces para poder imprimir la variable puedes transformar la variable a una cadena o puedes poner una "," en vez de un "+".
+
+`print("El número que escogiste es: ", numero)`
