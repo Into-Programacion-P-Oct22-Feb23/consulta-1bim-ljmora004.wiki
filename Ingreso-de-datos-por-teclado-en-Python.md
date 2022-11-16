@@ -9,3 +9,5 @@ Cuando pedimos datos de entrada al usuario, ya sea que este ingrese palabras, n�
 `numero = float(input("Ingrese un número decimal: "))`
 
 `numero = complex(input("Ingrese un número complejo: "))`
+
+*Es importante recordar que para imprimir las variables numéricas que pedimos por teclado no se pueden concatenar con un + a una leyenda ya que en Python eso solo se puede hacer con texto. Para eso puedes transformar la variable con un string() o poniendo una "," en vez de un "+".
