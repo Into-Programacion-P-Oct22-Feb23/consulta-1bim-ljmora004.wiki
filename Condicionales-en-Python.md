@@ -1,4 +1,4 @@
-En Python existe dos tipos de sentencias condicionales; simples y compuestas:
+En Python existe tres tipos de sentencias condicionales; simples, compuestas y múltiples:
 
 ### Sentencias condicionales Simples:
 Para las sentencias condicionales simples en Python siempre debemos usar la palabra reservada "if" seguida de la expresión lógica.          
@@ -20,3 +20,19 @@ Para las sentencias condicionales compuestas en Python también debemos usar la 
 `TAB Instrucciones a ejecutar`
 
 *Nunca se ejecutarán ambas ramas a la vez, solo una de ellas ya sea la rama de la condición verdadera o la rama de la condición falsa.
+
+
+### Sentencias condicionales múltiples:
+Las sentencias condicionales múltiples tienen como finalidad poder escoger entre más de dos condiciones dentro del if, para esto utilizaremos una nueva palabra reservada denominada **elif**. Al final la última condición corresponderá a un else.
+
+`if expresión lógica:`
+ 
+`TAB Instrucciones a ejecutar`
+
+`elif:`
+ 
+`TAB Instrucciones a ejecutar`
+
+`else:`
+ 
+`TAB Instrucciones a ejecutar`
